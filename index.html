@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roach Body Shop & Wrecker Service | Expert Auto Repair in Woodward, OK</title>
+    <meta name="description" content="Professional auto body repair and wrecker service in Woodward, Oklahoma. Expert collision repair, towing, and vehicle restoration.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-color: #1a2332;
+            --secondary-color: #d4af37;
+            --accent-color: #c9a020;
+            --text-dark: #1a2332;
+            --text-light: #ffffff;
+            --gray-light: #f5f5f5;
+            --gray-medium: #e0e0e0;
+            --gray-dark: #666666;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--text-dark);
+        }
+
+        /* Top Bar */
+        .top-bar {
+            background: var(--primary-color);
+            color: var(--text-light);
+            padding: 12px 0;
+            font-size: 14px;
+        }
+
+        .top-bar .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .top-bar a {
+            color: var(--secondary-color);
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+
+        .top-bar a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Header */
+        header {
+            background: var(--text-light);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        header .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            color: var(--primary-color);
+        }
+
+        .logo span {
+            color: var(--secondary-color);
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            color: var(--text-dark);
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+            font-size: 16px;
+        }
+
+        nav a:hover {
+            color: var(--secondary-color);
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 28px;
+            color: var(--primary-color);
+            cursor: pointer;
+        }
+
+        /* Hero Section */
+        .hero {
+            background: linear-gradient(135deg, var(--primary-color) 0%, #2a3f5f 100%);
+            color: var(--text-light);
+            padding: 80px 20px;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            font-weight: 700;
+        }
+
+        .hero p {
+            font-size: 20px;
+            margin-bottom: 30px;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--secondary-color);
+            color: var(--primary-color);
+            padding: 15px 40px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: 700;
+            font-size: 18px;
+            transition: all 0.3s;
+            border: none;
+            cursor: pointer;
+        }
+
+        .cta-button:hover {
+            background: var(--accent-color);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(212, 175, 55, 0.3);
+        }
+
+        /* Container */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 60px 20px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 36px;
+            margin-bottom: 50px;
+            color: var(--primary-color);
+            font-weight: 700;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 4px;
+            background: var(--secondary-color);
+            margin: 15px auto 0;
+        }
+
+        /* Services */
+        #services {
+            background: var(--gray-light);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            background: var(--text-light);
+            padding: 40px 30px;
+            border-radius: 8px;
+            text-align: center;
+            transition: all 0.3s;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 20px rgba(0,0,0,0.15);
+        }
+
+        .service-icon {
+            font-size: 48px;
+            color: var(--secondary-color);
+            margin-bottom: 20px;
+        }
+
+        .service-card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: var(--primary-color);
+        }
+
+        .service-card p {
+            color: var(--gray-dark);
+            line-height: 1.6;
+        }
+
+        /* Reviews */
+        .reviews-container {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 25px;
+            margin-bottom: 30px;
+        }
+
+        .review-card {
+            background: var(--text-light);
+            padding: 25px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            border-left: 4px solid var(--secondary-color);
+        }
+
+        .review-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        .reviewer-name {
+            font-weight: 700;
+            font-size: 18px;
+            color: var(--primary-color);
+        }
+
+        .stars {
+            color: var(--secondary-color);
+            font-size: 18px;
+        }
+
+        .review-body {
+            color: var(--gray-dark);
+            line-height: 1.6;
+            font-size: 15px;
+        }
+
+        .load-more-btn {
+            display: block;
+            margin: 0 auto;
+            background: var(--primary-color);
+            color: var(--text-light);
+            padding: 12px 35px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .load-more-btn:hover {
+            background: var(--secondary-color);
+            color: var(--primary-color);
+        }
+
+        .load-more-btn.hidden {
+            display: none;
+        }
+
+        /* Contact Section */
+        #contact {
+            background: var(--gray-light);
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 50px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .contact-info {
+            background: var(--text-light);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .contact-info h3 {
+            font-size: 28px;
+            margin-bottom: 25px;
+            color: var(--primary-color);
+        }
+
+        .info-item {
+            display: flex;
+            align-items: start;
+            margin-bottom: 20px;
+            gap: 15px;
+        }
+
+        .info-icon {
+            color: var(--secondary-color);
+            font-size: 24px;
+            min-width: 24px;
+        }
+
+        .info-item p {
+            color: var(--gray-dark);
+            line-height: 1.8;
+        }
+
+        .info-item a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        .info-item a:hover {
+            color: var(--secondary-color);
+        }
+
+        .contact-form {
+            background: var(--text-light);
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .contact-form h3 {
+            font-size: 28px;
+            margin-bottom: 25px;
+            color: var(--primary-color);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: var(--primary-color);
+            font-weight: 600;
+        }
+
+        .form-group input,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid var(--gray-medium);
+            border-radius: 5px;
+            font-size: 16px;
+            font-family: inherit;
+            transition: border-color 0.3s;
+        }
+
+        .form-group input:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--secondary-color);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+
+        /* Map Section */
+        #location {
+            background: var(--text-light);
+        }
+
+        .map-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 450px;
+            border: none;
+        }
+
+        /* Footer */
+        footer {
+            background: var(--primary-color);
+            color: var(--text-light);
+            padding: 40px 20px 20px;
+            text-align: center;
+        }
+
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .footer-content p {
+            margin-bottom: 15px;
+        }
+
+        .footer-content a {
+            color: var(--secondary-color);
+            text-decoration: none;
+        }
+
+        .footer-content a:hover {
+            color: var(--accent-color);
+        }
+
+        /* Hours */
+        .hours-table {
+            background: var(--text-light);
+            border-radius: 8px;
+            padding: 30px;
+            margin-top: 20px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+        }
+
+        .hours-table h4 {
+            font-size: 22px;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+
+        .hours-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 12px 0;
+            border-bottom: 1px solid var(--gray-medium);
+        }
+
+        .hours-row:last-child {
+            border-bottom: none;
+        }
+
+        .day {
+            font-weight: 600;
+            color: var(--primary-color);
+        }
+
+        .time {
+            color: var(--gray-dark);
+        }
+
+        /* Square Payment */
+        .payment-section {
+            background: var(--text-light);
+            padding: 30px;
+            border-radius: 8px;
+            margin-top: 30px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+            text-align: center;
+        }
+
+        .payment-section h4 {
+            font-size: 22px;
+            margin-bottom: 20px;
+            color: var(--primary-color);
+        }
+
+        #payment-form {
+            max-width: 500px;
+            margin: 0 auto;
+        }
+
+        /* Responsive */
+        @media (max-width: 968px) {
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            nav ul {
+                display: none;
+            }
+
+            .mobile-menu-btn {
+                display: block;
+            }
+
+            nav.active ul {
+                display: flex;
+                flex-direction: column;
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--text-light);
+                padding: 20px;
+                box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            }
+
+            .hero h1 {
+                font-size: 36px;
+            }
+
+            .hero p {
+                font-size: 18px;
+            }
+
+            .reviews-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 600px) {
+            .top-bar .container {
+                flex-direction: column;
+                text-align: center;
+            }
+
+            .section-title {
+                font-size: 28px;
+            }
+
+            .hero h1 {
+                font-size: 28px;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div>📍 3800 Oklahoma Ave, Woodward, OK 73801</div>
+            <div>📞 <a href="tel:+15802567234">(580) 256-7234</a></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="logo">
+                Roach <span>Body Shop</span>
+            </div>
+            <nav id="mainNav">
+                <button class="mobile-menu-btn" onclick="toggleMenu()">☰</button>
+                <ul>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#location">Location</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Expert Auto Body Repair & Wrecker Service</h1>
+            <p>Trusted by Woodward, Oklahoma for over years. Professional collision repair, towing, and complete vehicle restoration services.</p>
+            <a href="tel:+15802567234" class="cta-button">Call Now: (580) 256-7234</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">🔧</div>
+                <h3>Collision Repair</h3>
+                <p>Expert collision repair services using state-of-the-art equipment and techniques to restore your vehicle to pre-accident condition.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚗</div>
+                <h3>Auto Body Work</h3>
+                <p>Complete auto body services including dent repair, paint matching, and panel replacement with precision craftsmanship.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🚛</div>
+                <h3>Wrecker Service</h3>
+                <p>24/7 towing and wrecker services for emergency roadside assistance, vehicle recovery, and safe transportation.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🎨</div>
+                <h3>Paint & Refinishing</h3>
+                <p>Professional paint services with computer color matching for a flawless finish that matches your vehicle perfectly.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">🛡️</div>
+                <h3>Frame Straightening</h3>
+                <p>Advanced frame straightening and alignment to ensure your vehicle's structural integrity and safety.</p>
+            </div>
+            <div class="service-card">
+                <div class="service-icon">📋</div>
+                <h3>Insurance Claims</h3>
+                <p>We work directly with all insurance companies to make your claims process smooth and hassle-free.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews">
+        <h2 class="section-title">Customer Reviews</h2>
+        <div class="reviews-container">
+            <div class="reviews-grid" id="reviewsGrid"></div>
+            <button class="load-more-btn" id="loadMoreBtn" onclick="loadMoreReviews()">
+                Show More Reviews
+            </button>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <div class="info-item">
+                    <div class="info-icon">📍</div>
+                    <div>
+                        <p><strong>Address</strong><br>
+                        3800 Oklahoma Ave<br>
+                        Woodward, OK 73801</p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">📞</div>
+                    <div>
+                        <p><strong>Phone</strong><br>
+                        <a href="tel:+15802567234">(580) 256-7234</a></p>
+                    </div>
+                </div>
+                <div class="info-item">
+                    <div class="info-icon">✉️</div>
+                    <div>
+                        <p><strong>Email</strong><br>
+                        <a href="mailto:info@roachbodyshop.com">info@roachbodyshop.com</a></p>
+                    </div>
+                </div>
+                
+                <div class="hours-table">
+                    <h4>Business Hours</h4>
+                    <div class="hours-row">
+                        <span class="day">Monday</span>
+                        <span class="time">8:00 AM - 5:00 PM</span>
+                    </div>
+                    <div class="hours-row">
+                        <span class="day">Tuesday</span>
+                        <span class="time">8:00 AM - 5:00 PM</span>
+                    </div>
+                    <div class="hours-row">
+                        <span class="day">Wednesday</span>
+                        <span class="time">8:00 AM - 5:00 PM</span>
+                    </div>
+                    <div class="hours-row">
+                        <span class="day">Thursday</span>
+                        <span class="time">8:00 AM - 5:00 PM</span>
+                    </div>
+                    <div class="hours-row">
+                        <span class="day">Friday</span>
+                        <span class="time">8:00 AM - 5:00 PM</span>
+                    </div>
+                    <div class="hours-row">
+                        <span class="day">Saturday</span>
+                        <span class="time">Closed</span>
+                    </div>
+                    <div class="hours-row">
+                        <span class="day">Sunday</span>
+                        <span class="time">Closed</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form">
+                <h3>Send Us a Message</h3>
+                <form id="contactForm" onsubmit="handleSubmit(event)">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+
+        <!-- Square Payment Integration -->
+        <div class="payment-section">
+            <h4>Secure Online Payments</h4>
+            <p style="color: var(--gray-dark); margin-bottom: 20px;">Pay your invoice securely online using Square</p>
+            <div id="payment-form">
+                <!-- Square payment form will be initialized here -->
+                <p style="color: var(--gray-dark); font-size: 14px;">
+                    <strong>Setup Instructions:</strong><br>
+                    1. Sign up for Square at <a href="https://squareup.com" target="_blank" style="color: var(--secondary-color);">squareup.com</a><br>
+                    2. Get your Location ID from Square Dashboard<br>
+                    3. Replace YOUR_LOCATION_ID in the code (line 710)<br>
+                    4. Add your Square Application ID
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location">
+        <h2 class="section-title">Visit Us</h2>
+        <div class="map-container">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3223.6757744445516!2d-99.43173611523438!3d36.43412978001141!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x87a8c4ebb0ba2dbd%3A0x5174ceabfe86d53!2sRoach%20Body%20Shop%20%26%20Wrecker%20Service!5e0!3m2!1sen!2sus!4v1729545821234!5m2!1sen!2sus" 
+                allowfullscreen="" 
+                loading="lazy" 
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <p><strong>Roach Body Shop & Wrecker Service</strong></p>
+            <p>3800 Oklahoma Ave, Woodward, OK 73801</p>
+            <p>Phone: <a href="tel:+15802567234">(580) 256-7234</a></p>
+            <p style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(255,255,255,0.2);">
+                &copy; 2025 Roach Body Shop & Wrecker Service. All rights reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script>
+        // Reviews Data - Add your actual reviews here
+        const reviews = [
+            { name: "Customer 1", rating: 5, body: "" },
+            { name: "Customer 2", rating: 5, body: "" },
+            { name: "Customer 3", rating: 5, body: "" },
+            { name: "Customer 4", rating: 5, body: "" },
+            { name: "Customer 5", rating: 5, body: "" }
+        ];
+
+        let displayedReviews = 0;
+        const reviewsPerLoad = 6;
+
+        function renderReviews(count) {
+            const grid = document.getElementById('reviewsGrid');
+            const end = Math.min(displayedReviews + count, reviews.length);
+            
+            for (let i = displayedReviews; i < end; i++) {
+                const review = reviews[i];
+                const card = document.createElement('div');
+                card.className = 'review-card';
+                card.innerHTML = `
+                    <div class="review-header">
+                        <div class="reviewer-name">${review.name}</div>
+                        <div class="stars">${'★'.repeat(review.rating)}</div>
+                    </div>
+                    ${review.body ? `<div class="review-body">${review.body}</div>` : ''}
+                `;
+                grid.appendChild(card);
+            }
+            
+            displayedReviews = end;
+            updateLoadMoreButton();
+        }
+
+        function updateLoadMoreButton() {
+            const btn = document.getElementById('loadMoreBtn');
+            const remaining = reviews.length - displayedReviews;
+            
+            if (remaining <= 0) {
+                btn.classList.add('hidden');
+            } else {
+                const toShow = Math.min(remaining, reviewsPerLoad);
+                btn.textContent = `Show ${toShow} More Review${toShow > 1 ? 's' : ''} (Total ${remaining})`;
+            }
+        }
+
+        function loadMoreReviews() {
+            renderReviews(reviewsPerLoad);
+        }
+
+        // Mobile menu toggle
+        function toggleMenu() {
+            document.getElementById('mainNav').classList.toggle('active');
+        }
+
+        // Form submission
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            const formData = new FormData(event.target);
+            const data = {
+                name: formData.get('name'),
+                email: formData.get('email'),
+                phone: formData.get('phone'),
+                message: formData.get('message')
+            };
+            
+            // Create mailto link
+            const subject = encodeURIComponent('New Contact Form Submission from ' + data.name);
+            const body = encodeURIComponent(
+                `Name: ${data.name}\n` +
+                `Email: ${data.email}\n` +
+                `Phone: ${data.phone || 'Not provided'}\n\n` +
+                `Message:\n${data.message}`
+            );
+            
+            window.location.href = `mailto:info@roachbodyshop.com?subject=${subject}&body=${body}`;
+            
+            alert('Thank you for your message! Your default email client will open to send your message.');
+            event.target.reset();
+        }
+
+        // Smooth scrolling
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                    // Close mobile menu if open
+                    document.getElementById('mainNav').classList.remove('active');
+                }
+            });
+        });
+
+        // Initialize reviews on page load
+        window.addEventListener('DOMContentLoaded', () => {
+            renderReviews(reviewsPerLoad);
+        });
+
+        // Square Payment Integration
+        // REPLACE 'YOUR_LOCATION_ID' WITH YOUR ACTUAL SQUARE LOCATION ID
+        // REPLACE 'YOUR_APPLICATION_ID' WITH YOUR ACTUAL SQUARE APPLICATION ID
+        /*
+        Uncomment and configure this section when ready to use Square payments:
+        
+        const SQUARE_LOCATION_ID = 'YOUR_LOCATION_ID';
+        const SQUARE_APPLICATION_ID = 'YOUR_APPLICATION_ID';
+        
+        async function initializeSquarePayments() {
+            if (!window.Square) {
+                console.error('Square.js failed to load');
+                return;
+            }
+            
+            try {
+                const payments = window.Square.payments(SQUARE_APPLICATION_ID, SQUARE_LOCATION_ID);
+                const card = await payments.card();
+                await card.attach('#payment-form');
+                
+                // Handle payment submission
+                document.getElementById('payment-form').addEventListener('submit', async (event) => {
+                    event.preventDefault();
+                    const result = await card.tokenize();
+                    if (result.status === 'OK') {
+                        // Send token to your server for processing
+                        console.log('Payment token:', result.token);
+                    }
+                });
+            } catch (e) {
+                console.error('Payment initialization failed:', e);
+            }
+        }
+        
+        // Load Square SDK
+        const script = document.createElement('script');
+        script.src = 'https://sandbox.web.squarecdn.com/v1/square.js';
+        script.onload = initializeSquarePayments;
+        document.head.appendChild(script);
+        */// Square Payment Integration
+        // REPLACE 'YOUR_LOCATION_ID' WITH YOUR ACTUAL SQUARE LOCATION ID
+        // REPLACE 'YOUR_APPLICATION_ID' WITH YOUR ACTUAL SQUARE APPLICATION ID
+        const SQUARE_LOCATION_ID = 'YOUR_LOCATION_ID';
+        const SQUARE_APPLICATION_ID = 'YOUR_APPLICATION_ID';
+        
+        async function initializeSquarePayments() {
+            if (!window.Square) {
+                console.error('Square.js failed to load');
+                return;
+            }
+            
+            try {
+                const payments = window.Square.payments(SQUARE_APPLICATION_ID, SQUARE_LOCATION_ID);
+                const card = await payments.card();
+                await card.attach('#payment-form');
+                
+                // Handle payment submission
+                document.getElementById('payment-form').addEventListener('submit', async (event) => {
+                    event.preventDefault();
+                    const result = await card.tokenize();
+                    if (result.status === 'OK') {
+                        // Send token to your server for processing
+                        console.log('Payment token:', result.token);
+                    }
+                });
+            } catch (e) {
+                console.error('Payment initialization failed:', e);
+            }
+        }
+        
+        // Load Square SDK
+        const script = document.createElement('script');
+        script.src = 'https://sandbox.web.squarecdn.com/v1/square.js';
+        script.onload = initializeSquarePayments;
+        document.head.appendChild(script);
+    </script>
+</body>
+</html>
